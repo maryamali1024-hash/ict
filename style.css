@@ -1,0 +1,15 @@
+:root { --ink: #17223b; --paper: #fffaf0; --coral: #ff765e; --blue: #dfeafa; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 17px/1.65 "Trebuchet MS", Arial, sans-serif; }
+.hero { padding: 88px 24px 72px; text-align: center; background: var(--blue); }
+.hero > p:not(.eyebrow) { max-width: 620px; margin: 0 auto 26px; }
+h1, h2 { line-height: 1.15; }
+h1 { margin: 8px auto 16px; font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: -.04em; }
+h2 { font-size: 1.4rem; }
+.eyebrow { color: #52627d; font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.button { display: inline-block; padding: 11px 20px; border-radius: 999px; background: var(--coral); color: #fff; font-weight: 700; text-decoration: none; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; max-width: 900px; margin: 38px auto; padding: 0 22px; }
+.card { padding: 22px; border: 1px solid #e7e1d6; border-radius: 16px; background: #fff; }
+.page-wrap { max-width: 720px; margin: 72px auto; padding: 0 24px; }
+.text-link { display: inline-block; margin-top: 24px; color: #304b77; font-weight: 700; }
+footer { padding: 20px; color: #52627d; text-align: center; font-size: .9rem; }
