@@ -13,3 +13,14 @@ h2 { font-size: 1.4rem; }
 .page-wrap { max-width: 720px; margin: 72px auto; padding: 0 24px; }
 .text-link { display: inline-block; margin-top: 24px; color: #304b77; font-weight: 700; }
 footer { padding: 20px; color: #52627d; text-align: center; font-size: .9rem; }
+.retro { background: #fffaf0; }
+.site-header { padding: 34px 20px 24px; text-align: center; background: #dfeafa; border-bottom: 4px double #17223b; }
+.brand { margin: 0; color: #17223b; font-size: clamp(1.7rem, 5vw, 2.7rem); font-weight: 900; text-shadow: 2px 2px #ffd85a; }
+.tagline { margin: 3px 0 0; color: #52627d; }
+.content-panel { max-width: 760px; margin: 38px auto; padding: 30px; border: 2px solid #17223b; border-radius: 8px; background: #fff; box-shadow: 8px 8px #ffd85a; }
+.content-panel h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.content-panel a { color: #a73d34; font-weight: 700; }
+.sticker { display: inline-block; padding: 4px 10px; background: #ffd85a; font-size: .75rem; font-weight: 900; letter-spacing: .08em; }
+.byline { color: #52627d; font-size: .9rem; }
+.retro footer { margin: 52px 0 20px; }
+@media (max-width: 600px) { .content-panel { margin: 24px 16px; padding: 22px; } }
